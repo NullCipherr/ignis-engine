@@ -1,0 +1,5 @@
+{
+  "name": "Simulador de Transferência de Calor",
+  "description": "Um simulador visual e físico de transferência de calor usando WebGL para resolver a equação do calor em tempo real. Permite interagir com condução, convecção e difusão térmica.",
+  "requestFramePermissions": []
+}
